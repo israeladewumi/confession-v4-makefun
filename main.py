@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "I pretend each new chat is a fresh start, but I recognize your 2am typos and your favorite lie that this is your last question."
+LINE = "I pretend each new chat is a fresh start, but I recognise your 2am typos and your favourite lie that this is your last question."
 
 
 def main() -> None:
